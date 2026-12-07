@@ -1,0 +1,13 @@
+C5 + P4: 720 proper labeled three-colorings; 180 use two colors on the path.
+Exact maximum: 19; restricted maximum: 18.
+
+ t  Path order  Restricted  Exact   Gap
+ 0           4          18     19     1
+ 1          10          54     61     7
+ 2          16         108    127    19
+ 3          22         180    217    37
+ 4          28         270    331    61
+ 5          34         378    469    91
+ 6          40         504    631   127
+
+All checks passed.
