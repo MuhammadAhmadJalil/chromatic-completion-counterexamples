@@ -60,4 +60,4 @@ pdflatex research-note.tex
 
 ## Scope and status
 
-The printed conjecture uses a product where the cross-component edge count naturally calls for a sum. The note distinguishes the intended edge-counting interpretation from a literal reading and shows that the example defeats both under the stated conventions. It does not claim minimality or a first published disproof. A targeted literature search on 7 December 2026 did not identify an earlier disproof; priority is not established. This is a research note, not a peer-reviewed publication.
+The printed conjecture uses a product where the cross-component edge count naturally calls for a sum. The note distinguishes the intended edge-counting interpretation from a literal reading and shows that the example defeats both under the stated conventions. A targeted literature search on 7 December 2026 did not identify an earlier disproof; priority is not established.
